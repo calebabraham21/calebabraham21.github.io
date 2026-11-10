@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Collection | Caleb Abraham</title>
+  <meta name="description" content="Browse the covers of my movies and records.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Collection | Caleb Abraham">
+  <meta property="og:description" content="Browse the covers of my movies and records.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="identity" href="index.html">Caleb Abraham</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="collection.html" aria-current="page">Collection</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+      </button>
+    </header>
+    <main id="main" tabindex="-1">
+      <h1 class="visually-hidden">Collection</h1>
+      <section class="collection-section" id="films" aria-labelledby="films-title">
+        <div class="section-heading">
+          <h2 id="films-title">Movies</h2>
+          <span class="meta">9 movies</span>
+        </div>
+        <fieldset class="flip-bin film-bin" aria-describedby="film-help">
+          <legend class="bin-legend">Browse movies</legend>
+          <p class="bin-help" id="film-help">Select a cover to see the full photo. Browse with Previous and Next, or tab into the bin and use the arrow keys.</p>
+          <ol class="bin-stack" role="list">
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-01" aria-labelledby="film-01-title" checked>
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/blue-velvet-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-01" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-01-cover" command="show-modal" aria-label="View cover of Blue Velvet"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">01 / 09 <time datetime="1986">1986</time></p>
+                <h3 id="film-01-title">Blue Velvet</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-09"><span>←</span> Previous</label>
+                  <label for="film-02">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-01-cover" aria-labelledby="film-01-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-01-cover-title">Blue Velvet</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/blue-velvet-back.webp" alt="Back cover of Blue Velvet" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/blue-velvet-front.webp" alt="Front cover of Blue Velvet" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-02" aria-labelledby="film-02-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/dazed-and-confused-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-02" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-02-cover" command="show-modal" aria-label="View cover of Dazed and Confused"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">02 / 09 <time datetime="1993">1993</time></p>
+                <h3 id="film-02-title">Dazed and Confused</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-01"><span>←</span> Previous</label>
+                  <label for="film-03">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-02-cover" aria-labelledby="film-02-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-02-cover-title">Dazed and Confused</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/dazed-and-confused-back.webp" alt="Back cover of Dazed and Confused" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/dazed-and-confused-front.webp" alt="Front cover of Dazed and Confused" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-03" aria-labelledby="film-03-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/do-the-right-thing-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-03" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-03-cover" command="show-modal" aria-label="View cover of Do the Right Thing"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">03 / 09 <time datetime="1989">1989</time></p>
+                <h3 id="film-03-title">Do the Right Thing</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-02"><span>←</span> Previous</label>
+                  <label for="film-04">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-03-cover" aria-labelledby="film-03-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-03-cover-title">Do the Right Thing</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/do-the-right-thing-back.webp" alt="Back cover of Do the Right Thing" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/do-the-right-thing-front.webp" alt="Front cover of Do the Right Thing" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-04" aria-labelledby="film-04-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/eyes-wide-shut-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-04" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-04-cover" command="show-modal" aria-label="View cover of Eyes Wide Shut"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">04 / 09 <time datetime="1999">1999</time></p>
+                <h3 id="film-04-title">Eyes Wide Shut</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-03"><span>←</span> Previous</label>
+                  <label for="film-05">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-04-cover" aria-labelledby="film-04-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-04-cover-title">Eyes Wide Shut</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/eyes-wide-shut-back.webp" alt="Back cover of Eyes Wide Shut" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/eyes-wide-shut-front.webp" alt="Front cover of Eyes Wide Shut" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-05" aria-labelledby="film-05-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/memories-of-murder-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-05" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-05-cover" command="show-modal" aria-label="View cover of Memories of Murder"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">05 / 09 <time datetime="2003">2003</time></p>
+                <h3 id="film-05-title">Memories of Murder</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-04"><span>←</span> Previous</label>
+                  <label for="film-06">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-05-cover" aria-labelledby="film-05-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-05-cover-title">Memories of Murder</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/memories-of-murder-back.webp" alt="Back cover of Memories of Murder" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/memories-of-murder-front.webp" alt="Front cover of Memories of Murder" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-06" aria-labelledby="film-06-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/mulholland-dr-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-06" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-06-cover" command="show-modal" aria-label="View cover of Mulholland Dr."><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">06 / 09 <time datetime="2001">2001</time></p>
+                <h3 id="film-06-title">Mulholland Dr.</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-05"><span>←</span> Previous</label>
+                  <label for="film-07">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-06-cover" aria-labelledby="film-06-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-06-cover-title">Mulholland Dr.</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/mulholland-dr-back.webp" alt="Back cover of Mulholland Dr." width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/mulholland-dr-front.webp" alt="Front cover of Mulholland Dr." width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-07" aria-labelledby="film-07-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/raging-bull-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-07" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-07-cover" command="show-modal" aria-label="View cover of Raging Bull"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">07 / 09 <time datetime="1980">1980</time></p>
+                <h3 id="film-07-title">Raging Bull</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-06"><span>←</span> Previous</label>
+                  <label for="film-08">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-07-cover" aria-labelledby="film-07-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-07-cover-title">Raging Bull</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/raging-bull-back.webp" alt="Back cover of Raging Bull" width="600" height="800" loading="lazy">
+                  <details class="cover-alternate">
+                    <summary>Second back photo</summary>
+                    <img src="assets/images/collection/raging-bull-back-2.webp" alt="Second back photo of Raging Bull" width="600" height="800" loading="lazy">
+                  </details>
+                </details>
+                <img src="assets/images/collection/raging-bull-front.webp" alt="Front cover of Raging Bull" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-08" aria-labelledby="film-08-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/twin-peaks-fire-walk-with-me-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-08" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-08-cover" command="show-modal" aria-label="View cover of Twin Peaks: Fire Walk with Me"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">08 / 09 <time datetime="1992">1992</time></p>
+                <h3 id="film-08-title">Twin Peaks: Fire Walk with Me</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-07"><span>←</span> Previous</label>
+                  <label for="film-09">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-08-cover" aria-labelledby="film-08-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-08-cover-title">Twin Peaks: Fire Walk with Me</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/twin-peaks-fire-walk-with-me-back.webp" alt="Back cover of Twin Peaks: Fire Walk with Me" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/twin-peaks-fire-walk-with-me-front.webp" alt="Front cover of Twin Peaks: Fire Walk with Me" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="film-sleeve" id="film-09" aria-labelledby="film-09-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/y-tu-mama-tambien-front.webp" alt="" decoding="async" width="600" height="800">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="film-09" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="film-09-cover" command="show-modal" aria-label="View cover of Y tu mamá también"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">09 / 09 <time datetime="2001">2001</time></p>
+                <h3 id="film-09-title">Y tu mamá también</h3>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="film-08"><span>←</span> Previous</label>
+                  <label for="film-01">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="film-09-cover" aria-labelledby="film-09-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="film-09-cover-title">Y tu mamá también</h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <details class="cover-flip">
+                  <summary>
+                    <span class="flip-to-back">Flip to back</span>
+                    <span class="flip-to-front">Flip to front</span>
+                  </summary>
+                  <img src="assets/images/collection/y-tu-mama-tambien-back.webp" alt="Back cover of Y tu mamá también" width="600" height="800" loading="lazy">
+                </details>
+                <img src="assets/images/collection/y-tu-mama-tambien-front.webp" alt="Front cover of Y tu mamá también" width="600" height="800" loading="lazy">
+              </dialog>
+            </li>
+          </ol>
+        </fieldset>
+      </section>
+      <section class="collection-section" id="records" aria-labelledby="records-title">
+        <div class="section-heading">
+          <h2 id="records-title">Records</h2>
+          <span class="meta">18 records</span>
+        </div>
+        <fieldset class="flip-bin record-bin" aria-describedby="record-help">
+          <legend class="bin-legend">Browse records</legend>
+          <p class="bin-help" id="record-help">Select a cover to see the full photo. Browse with Previous and Next, or tab into the bin and use the arrow keys.</p>
+          <ol class="bin-stack" role="list">
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-01" aria-labelledby="record-01-title" checked>
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/74-jailbreak-ac-dc.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-01" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-01-cover" command="show-modal" aria-label="View cover of &#x27;74 Jailbreak"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">01 / 18 <time datetime="1984">1984</time></p>
+                <h3 id="record-01-title">&#x27;74 Jailbreak</h3>
+                <p class="sleeve-artist">AC/DC</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-18"><span>←</span> Previous</label>
+                  <label for="record-02">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-01-cover" aria-labelledby="record-01-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-01-cover-title">&#x27;74 Jailbreak <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/74-jailbreak-ac-dc.webp" alt="Album cover of &#x27;74 Jailbreak" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-02" aria-labelledby="record-02-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/1984-van-halen.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-02" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-02-cover" command="show-modal" aria-label="View cover of 1984"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">02 / 18 <time datetime="1984">1984</time></p>
+                <h3 id="record-02-title">1984</h3>
+                <p class="sleeve-artist">Van Halen</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-01"><span>←</span> Previous</label>
+                  <label for="record-03">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-02-cover" aria-labelledby="record-02-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-02-cover-title">1984 <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/1984-van-halen.webp" alt="Album cover of 1984" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-03" aria-labelledby="record-03-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/aja-steely-dan.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-03" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-03-cover" command="show-modal" aria-label="View cover of Aja"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">03 / 18 <time datetime="1977">1977</time></p>
+                <h3 id="record-03-title">Aja</h3>
+                <p class="sleeve-artist">Steely Dan</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-02"><span>←</span> Previous</label>
+                  <label for="record-04">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-03-cover" aria-labelledby="record-03-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-03-cover-title">Aja <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/aja-steely-dan.webp" alt="Album cover of Aja" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-04" aria-labelledby="record-04-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/breakfast-in-america-supertramp.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-04" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-04-cover" command="show-modal" aria-label="View cover of Breakfast in America"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">04 / 18 <time datetime="1979">1979</time></p>
+                <h3 id="record-04-title">Breakfast in America</h3>
+                <p class="sleeve-artist">Supertramp</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-03"><span>←</span> Previous</label>
+                  <label for="record-05">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-04-cover" aria-labelledby="record-04-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-04-cover-title">Breakfast in America <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/breakfast-in-america-supertramp.webp" alt="Album cover of Breakfast in America" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-05" aria-labelledby="record-05-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/breezin-george-benson.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-05" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-05-cover" command="show-modal" aria-label="View cover of Breezin&#x27;"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">05 / 18 <time datetime="1976">1976</time></p>
+                <h3 id="record-05-title">Breezin&#x27;</h3>
+                <p class="sleeve-artist">George Benson</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-04"><span>←</span> Previous</label>
+                  <label for="record-06">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-05-cover" aria-labelledby="record-05-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-05-cover-title">Breezin&#x27; <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/breezin-george-benson.webp" alt="Album cover of Breezin&#x27;" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-06" aria-labelledby="record-06-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/don-t-look-back-boston.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-06" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-06-cover" command="show-modal" aria-label="View cover of Don&#x27;t Look Back"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">06 / 18 <time datetime="1978">1978</time></p>
+                <h3 id="record-06-title">Don&#x27;t Look Back</h3>
+                <p class="sleeve-artist">Boston</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-05"><span>←</span> Previous</label>
+                  <label for="record-07">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-06-cover" aria-labelledby="record-06-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-06-cover-title">Don&#x27;t Look Back <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/don-t-look-back-boston.webp" alt="Album cover of Don&#x27;t Look Back" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-07" aria-labelledby="record-07-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/grace-jeff-buckley.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-07" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-07-cover" command="show-modal" aria-label="View cover of Grace"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">07 / 18 <time datetime="1994">1994</time></p>
+                <h3 id="record-07-title">Grace</h3>
+                <p class="sleeve-artist">Jeff Buckley</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-06"><span>←</span> Previous</label>
+                  <label for="record-08">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-07-cover" aria-labelledby="record-07-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-07-cover-title">Grace <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/grace-jeff-buckley.webp" alt="Album cover of Grace" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-08" aria-labelledby="record-08-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/invasion-of-your-privacy-ratt.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-08" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-08-cover" command="show-modal" aria-label="View cover of Invasion of Your Privacy"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">08 / 18 <time datetime="1985">1985</time></p>
+                <h3 id="record-08-title">Invasion of Your Privacy</h3>
+                <p class="sleeve-artist">Ratt</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-07"><span>←</span> Previous</label>
+                  <label for="record-09">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-08-cover" aria-labelledby="record-08-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-08-cover-title">Invasion of Your Privacy <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/invasion-of-your-privacy-ratt.webp" alt="Album cover of Invasion of Your Privacy" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-09" aria-labelledby="record-09-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/led-zeppelin-iv-led-zeppelin.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-09" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-09-cover" command="show-modal" aria-label="View cover of Led Zeppelin IV"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">09 / 18 <time datetime="1971">1971</time></p>
+                <h3 id="record-09-title">Led Zeppelin IV</h3>
+                <p class="sleeve-artist">Led Zeppelin</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-08"><span>←</span> Previous</label>
+                  <label for="record-10">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-09-cover" aria-labelledby="record-09-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-09-cover-title">Led Zeppelin IV <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/led-zeppelin-iv-led-zeppelin.webp" alt="Album cover of Led Zeppelin IV" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-10" aria-labelledby="record-10-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/minute-by-minute-the-doobie-brothers.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-10" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-10-cover" command="show-modal" aria-label="View cover of Minute by Minute"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">10 / 18 <time datetime="1978">1978</time></p>
+                <h3 id="record-10-title">Minute by Minute</h3>
+                <p class="sleeve-artist">The Doobie Brothers</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-09"><span>←</span> Previous</label>
+                  <label for="record-11">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-10-cover" aria-labelledby="record-10-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-10-cover-title">Minute by Minute <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/minute-by-minute-the-doobie-brothers.webp" alt="Album cover of Minute by Minute" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-11" aria-labelledby="record-11-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/out-of-the-cellar-ratt.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-11" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-11-cover" command="show-modal" aria-label="View cover of Out of the Cellar"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">11 / 18 <time datetime="1984">1984</time></p>
+                <h3 id="record-11-title">Out of the Cellar</h3>
+                <p class="sleeve-artist">Ratt</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-10"><span>←</span> Previous</label>
+                  <label for="record-12">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-11-cover" aria-labelledby="record-11-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-11-cover-title">Out of the Cellar <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/out-of-the-cellar-ratt.webp" alt="Album cover of Out of the Cellar" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-12" aria-labelledby="record-12-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/rebel-yell-billy-idol.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-12" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-12-cover" command="show-modal" aria-label="View cover of Rebel Yell"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">12 / 18 <time datetime="1983">1983</time></p>
+                <h3 id="record-12-title">Rebel Yell</h3>
+                <p class="sleeve-artist">Billy Idol</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-11"><span>←</span> Previous</label>
+                  <label for="record-13">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-12-cover" aria-labelledby="record-12-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-12-cover-title">Rebel Yell <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/rebel-yell-billy-idol.webp" alt="Album cover of Rebel Yell" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-13" aria-labelledby="record-13-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/ted-nugent-ted-nugent.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-13" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-13-cover" command="show-modal" aria-label="View cover of Ted Nugent"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">13 / 18 <time datetime="1975">1975</time></p>
+                <h3 id="record-13-title">Ted Nugent</h3>
+                <p class="sleeve-artist">Ted Nugent</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-12"><span>←</span> Previous</label>
+                  <label for="record-14">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-13-cover" aria-labelledby="record-13-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-13-cover-title">Ted Nugent <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/ted-nugent-ted-nugent.webp" alt="Album cover of Ted Nugent" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-14" aria-labelledby="record-14-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/toys-in-the-attic-aerosmith.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-14" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-14-cover" command="show-modal" aria-label="View cover of Toys in the Attic"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">14 / 18 <time datetime="1975">1975</time></p>
+                <h3 id="record-14-title">Toys in the Attic</h3>
+                <p class="sleeve-artist">Aerosmith</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-13"><span>←</span> Previous</label>
+                  <label for="record-15">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-14-cover" aria-labelledby="record-14-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-14-cover-title">Toys in the Attic <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/toys-in-the-attic-aerosmith.webp" alt="Album cover of Toys in the Attic" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-15" aria-labelledby="record-15-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/under-lock-and-key-dokken.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-15" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-15-cover" command="show-modal" aria-label="View cover of Under Lock and Key"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">15 / 18 <time datetime="1985">1985</time></p>
+                <h3 id="record-15-title">Under Lock and Key</h3>
+                <p class="sleeve-artist">Dokken</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-14"><span>←</span> Previous</label>
+                  <label for="record-16">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-15-cover" aria-labelledby="record-15-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-15-cover-title">Under Lock and Key <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/under-lock-and-key-dokken.webp" alt="Album cover of Under Lock and Key" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-16" aria-labelledby="record-16-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/van-halen-van-halen.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-16" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-16-cover" command="show-modal" aria-label="View cover of Van Halen"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">16 / 18 <time datetime="1978">1978</time></p>
+                <h3 id="record-16-title">Van Halen</h3>
+                <p class="sleeve-artist">Van Halen</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-15"><span>←</span> Previous</label>
+                  <label for="record-17">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-16-cover" aria-labelledby="record-16-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-16-cover-title">Van Halen <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/van-halen-van-halen.webp" alt="Album cover of Van Halen" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-17" aria-labelledby="record-17-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/wicked-sensation-lynch-mob.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-17" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-17-cover" command="show-modal" aria-label="View cover of Wicked Sensation"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">17 / 18 <time datetime="1990">1990</time></p>
+                <h3 id="record-17-title">Wicked Sensation</h3>
+                <p class="sleeve-artist">Lynch Mob</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-16"><span>←</span> Previous</label>
+                  <label for="record-18">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-17-cover" aria-labelledby="record-17-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-17-cover-title">Wicked Sensation <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/wicked-sensation-lynch-mob.webp" alt="Album cover of Wicked Sensation" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+            <li class="bin-sleeve">
+              <input class="sleeve-choice" type="radio" name="record-sleeve" id="record-18" aria-labelledby="record-18-title">
+              <div class="sleeve-art">
+                <div class="sleeve-cover">
+                  <img src="assets/images/collection/wish-you-were-here-pink-floyd.webp" alt="" loading="lazy" decoding="async" width="800" height="600">
+                  <label class="sleeve-hit sleeve-pick" aria-hidden="true" for="record-18" title="Pull this cover forward"></label>
+                  <button type="button" class="sleeve-hit sleeve-view" commandfor="record-18-cover" command="show-modal" aria-label="View cover of Wish You Were Here"><span>View cover</span></button>
+                </div>
+              </div>
+              <div class="sleeve-info">
+                <p class="meta sleeve-position">18 / 18 <time datetime="1975">1975</time></p>
+                <h3 id="record-18-title">Wish You Were Here</h3>
+                <p class="sleeve-artist">Pink Floyd</p>
+                <div class="bin-controls" aria-hidden="true">
+                  <label for="record-17"><span>←</span> Previous</label>
+                  <label for="record-01">Next <span>→</span></label>
+                </div>
+              </div>
+              <dialog class="cover-dialog" id="record-18-cover" aria-labelledby="record-18-cover-title" closedby="any">
+                <div class="cover-dialog-header">
+                  <h3 id="record-18-cover-title">Wish You Were Here <span>Album cover</span></h3>
+                  <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                </div>
+                <img src="assets/images/collection/wish-you-were-here-pink-floyd.webp" alt="Album cover of Wish You Were Here" width="800" height="600" loading="lazy">
+              </dialog>
+            </li>
+          </ol>
+        </fieldset>
+      </section>
+    </main>
+    <footer class="site-footer">
+      © 2026 Caleb Abraham
+      <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+</body>
+</html>
