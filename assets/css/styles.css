@@ -286,6 +286,10 @@ button { font: inherit; }
 .prose p { font-size: 1.05rem; }
 .prose p + p { margin-top: 1.1rem; }
 .prose h2 { margin-block: 2rem .5rem; font-size: 1.3rem; }
+.article-image, .article-figure img { width: 100%; height: auto; border-radius: .4rem; }
+.article-image { margin-bottom: 1.75rem; }
+.article-figure { margin: 1.5rem 0 0; }
+.article-figure figcaption { margin-top: .5rem; color: var(--muted); font-size: .875rem; }
 
 /* ---------- Collection ---------- */
 .collection-section + .collection-section {
