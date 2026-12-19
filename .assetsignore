@@ -1,0 +1,6 @@
+.git
+.assetsignore
+.nojekyll
+.wrangler
+node_modules
+wrangler.jsonc

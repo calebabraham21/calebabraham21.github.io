@@ -11,24 +11,28 @@
   <meta property="og:description" content="Things I’m making, including a battle royale and this website.">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <script src="assets/js/theme.js"></script>
+  <script src="assets/js/counter.js" defer></script>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body id="top" class="reading-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="site-shell">
     <header class="site-header">
+      <picture><source srcset="assets/images/retro/globe.png" media="(prefers-reduced-motion: reduce)"><img src="assets/images/retro/globe.gif" alt="" width="44" height="44"></picture>
       <a class="identity" href="index.html">Caleb Abraham</a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html" aria-current="page">Projects</a></li>
-          <li><a href="collection.html">Collection</a></li>
-        </ul>
-      </nav>
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z"/></svg>
       </button>
     </header>
+    <p class="ticker"><span>*** Welcome to my homepage! *** I added my game, Stramash, to the Projects page *** Email me if you like a record on my shelf ***</span><span aria-hidden="true">*** Welcome to my homepage! *** I added my game, Stramash, to the Projects page *** Email me if you like a record on my shelf ***</span></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="collection.html">Collection</a></li>
+      </ul>
+    </nav>
     <main id="main" tabindex="-1">
       <header class="page-intro">
         <h1>Projects</h1>
@@ -37,7 +41,7 @@
       <ul class="link-list is-stacked" role="list">
         <li>
           <a href="projects/stramash.html">
-            <h2 class="link-title">Stramash</h2>
+            <h2 class="link-title">Stramash <span class="new">NEW!</span></h2>
             <span class="link-desc">A battle royale set in the Scottish Highlands, made in Godot.</span>
             <span class="link-arrow" aria-hidden="true">→</span>
           </a>
@@ -51,8 +55,18 @@
         </li>
       </ul>
     </main>
+    <aside class="side" aria-label="Extras">
+      <div class="side-box construction"><span>Under construction</span></div>
+      <p class="side-box visits" data-visits hidden>You have been here <output>000001</output> time(s)</p>
+      <p><a href="mailto:calebabraham21@gmail.com?subject=Guestbook">Sign my guestbook</a><br>(it’s just email)</p>
+      <ul class="badges" role="list">
+        <li><a class="badge badge-stramash" href="projects/stramash.html">STRAMASH</a></li>
+        <li><span class="badge badge-size">Looks best at 800 x 600</span></li>
+        <li><span class="badge badge-frames">100% frame free</span></li>
+      </ul>
+    </aside>
     <footer class="site-footer">
-      © 2026 Caleb Abraham
+      <span>© 2026 Caleb Abraham. Last updated December 18, 2026.</span>
       <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
   </div>

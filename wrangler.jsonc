@@ -1,0 +1,6 @@
+{
+  // Publishes this repository to calebabraham.com. Cloudflare runs it after every push to main.
+  "name": "caleb-abraham",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./" }
+}
