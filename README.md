@@ -1,6 +1,6 @@
 # calebabraham.com
 
-My personal website: plain HTML, two stylesheets (the Stramash page has its own) and two small scripts. There is no build step.
+My personal website: plain HTML, one stylesheet and two small scripts. There is no build step.
 
 Pushing to `main` publishes it to both addresses:
 

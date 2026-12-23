@@ -5,247 +5,83 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Stramash | Caleb Abraham</title>
-  <meta name="description" content="A zombie battle royale set in the Scottish Highlands, made in Godot. Screenshots and update log.">
+  <meta name="description" content="A third-person battle royale set in the Scottish Highlands, made in Godot.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Stramash | Caleb Abraham">
-  <meta property="og:description" content="A zombie battle royale set in the Scottish Highlands, made in Godot. Screenshots and update log.">
+  <meta property="og:description" content="A third-person battle royale set in the Scottish Highlands, made in Godot.">
   <meta property="og:image" content="https://calebabraham.com/assets/images/stramash/cover.jpg">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <script src="../assets/js/theme.js"></script>
-  <link rel="stylesheet" href="../assets/css/stramash.css">
+  <script src="../assets/js/counter.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="hero">
-    <picture>
-      <img src="../assets/images/stramash/viaduct.webp" srcset="../assets/images/stramash/viaduct-960.webp 960w, ../assets/images/stramash/viaduct.webp 1920w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="A long stone railway viaduct crossing a glen beside a small town, with sunbeams over the mountains and smoke rising in the distance" width="1920" height="1080" fetchpriority="high">
-    </picture>
-    <nav class="bar" aria-label="Main navigation">
-      <a href="../index.html">Caleb Abraham</a>
-      <a href="../projects.html">Projects</a>
-      <a href="#updates">Updates</a>
-      <button class="theme" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>
+<body id="top" class="reading-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <picture><source srcset="../assets/images/retro/globe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/images/retro/globe.gif" alt="" width="44" height="44"></picture>
+      <a class="identity" href="../index.html">Caleb Abraham</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z"/></svg>
       </button>
+    </header>
+    <p class="ticker"><span>*** Welcome to my homepage! *** Stramash has an update log now *** Email me if you like a record on my shelf ***</span><span aria-hidden="true">*** Welcome to my homepage! *** Stramash has an update log now *** Email me if you like a record on my shelf ***</span></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../projects.html" aria-current="page">Projects</a></li>
+        <li><a href="../collection.html">Collection</a></li>
+      </ul>
     </nav>
-    <div class="hero-foot">
-      <h1><img src="../assets/images/stramash/wordmark.svg" alt="Stramash" width="1422" height="300"></h1>
-      <p>A zombie battle royale set in the Scottish Highlands.</p>
-    </div>
-  </header>
-
-  <main id="main" tabindex="-1">
-    <dl class="facts">
-      <div><dt>Latest version</dt><dd><a href="#v0.0.6">0.0.6</a></dd></div>
-      <div><dt>Battle royale</dt><dd>You and 23 bots</dd></div>
-      <div><dt>Online deathmatch</dt><dd>Up to 8 players</dd></div>
-      <div><dt>Made in</dt><dd>Godot</dd></div>
-    </dl>
-
-    <section class="about" aria-label="About the game">
-      <p class="lead">You parachute into Loch Arden, a holiday spot that emptied out in the middle of its festival weekend. Find a gun, watch for zombies, and stay ahead of the gas.</p>
-      <div class="more">
-        <p>Stramash is a third-person shooter I’m making in Godot. The name is a Scots word for a noisy brawl.</p>
-        <p>It’s in private testing with friends, so there’s no public download yet. I’d like to put it on Steam one day.</p>
-      </div>
-    </section>
-
-    <section class="shots" aria-label="Screenshots">
-      <figure class="wide">
-        <img src="../assets/images/stramash/kilcorran.webp" srcset="../assets/images/stramash/kilcorran-800.webp 800w, ../assets/images/stramash/kilcorran.webp 1600w" sizes="92vw" alt="A wet village road at sunset, with a post office and red phone box on one side and an abandoned camper van on the other" width="1600" height="900" loading="lazy">
-        <figcaption>Kilcorran, the harbour village. The smoke is Port Arden, the city across the loch.</figcaption>
-      </figure>
-      <figure class="big">
-        <img src="../assets/images/stramash/funfair.webp" srcset="../assets/images/stramash/funfair-800.webp 800w, ../assets/images/stramash/funfair.webp 1600w" sizes="(max-width: 52rem) 92vw, 54vw" alt="The striped gateway of an empty funfair, with a helter-skelter, a big wheel and a roundabout behind it" width="1600" height="900" loading="lazy">
-        <figcaption>The Arden Gathering, still set up.</figcaption>
-      </figure>
-      <figure class="small">
-        <img src="../assets/images/stramash/high-street.webp" srcset="../assets/images/stramash/high-street-800.webp 800w, ../assets/images/stramash/high-street.webp 1600w" sizes="(max-width: 52rem) 92vw, 38vw" alt="A cobbled high street with a cinema, shops and a clock tower, and a train stopped on the viaduct at the far end" width="1600" height="900" loading="lazy">
-        <figcaption>Inverdruim’s High Street, with the last train stopped above it.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/images/stramash/hatch.webp" srcset="../assets/images/stramash/hatch-800.webp 800w, ../assets/images/stramash/hatch.webp 1600w" sizes="(max-width: 52rem) 92vw, 46vw" alt="A glossy red hatchback with round headlamps parked on a lochside road" width="1600" height="900" loading="lazy">
-        <figcaption>The Rally Hatch is quick and fragile.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/images/stramash/wagon.webp" srcset="../assets/images/stramash/wagon-800.webp 800w, ../assets/images/stramash/wagon.webp 1600w" sizes="(max-width: 52rem) 92vw, 46vw" alt="A dark green four-by-four with a white roof, a winch bumper and a snorkel" width="1600" height="900" loading="lazy">
-        <figcaption>The Expedition 4x4 is slow and tough.</figcaption>
-      </figure>
-      <figure class="wide">
-        <img src="../assets/images/stramash/castle.webp" srcset="../assets/images/stramash/castle-800.webp 800w, ../assets/images/stramash/castle.webp 1600w" sizes="92vw" alt="A ruined castle on the loch, reached by a stone causeway with arches, with a mountain behind it" width="1600" height="900" loading="lazy">
-        <figcaption>Caisteal Corran.</figcaption>
-      </figure>
-    </section>
-
-    <section class="log" id="updates" aria-labelledby="updates-title">
-      <h2 id="updates-title">Updates</h2>
-      <p>What changed in each version, newest first.</p>
-
-      <article class="entry" id="v0.0.6">
-        <header><a class="version" href="#v0.0.6">0.0.6</a><time datetime="2026-12-22">December 22, 2026</time></header>
-        <div class="body">
-          <h3>Loch Arden’s last weekend</h3>
-          <p>The map has a story now. It was festival weekend, the city was already burning, and the evacuation stopped on the roads. Both cars are new too.</p>
-          <details open>
-            <summary>All changes</summary>
-            <h4>New</h4>
-            <ul>
-              <li>Inverdruim is a real town, with shops, a pub, a hotel and a bank you can search. The cinema became a hospital, and you can climb the clock tower.</li>
-              <li>Port Arden burns at the far end of the loch. You can see the smoke from all over the map.</li>
-              <li>There’s an abandoned funfair with a big wheel, dodgems, and one roundabout that’s still playing music.</li>
-              <li>Cars are jammed nose to tail at the west and south gates, with a checkpoint to fight over.</li>
-              <li>The ferry sank at Kilcorran quay. You can board her.</li>
-              <li>The last train never left the viaduct, and one coach is hanging off the edge.</li>
-              <li>The power station, radar dome, ski lodge, sawmill and salmon farm are proper places now.</li>
-              <li>Ruined crofts, barns and lost camps fill in the open country, with a lot more loot.</li>
-              <li>Places have their own sounds, like a far-off siren and the fairground organ.</li>
-            </ul>
-            <h4>Improved</h4>
-            <ul>
-              <li>Both cars are remodelled, with glossy paint that reflects the sky and road.</li>
-              <li>The light is a low evening sun, and it’s easier to spot people in the woods.</li>
-              <li>Hills no longer show repeating textures, and the roads are smoother.</li>
-            </ul>
-            <h4>Fixed</h4>
-            <ul>
-              <li>Swapping guns right after a reload no longer undoes the reload online.</li>
-            </ul>
-          </details>
+    <main id="main" tabindex="-1">
+      <article class="article-page">
+        <a class="back-link" href="../projects.html"><span aria-hidden="true">←</span> Projects</a>
+        <h1>Stramash</h1>
+        <img class="article-image" src="../assets/images/stramash/banner.webp" alt="The Stramash logo under a skull with a burning thistle growing out of it, in front of a red sun over a loch" width="1600" height="517">
+        <div class="prose">
+          <p>A zombie battle royale I’m making in Godot, set in the Scottish Highlands. It’s private while I test it with friends.</p>
         </div>
-      </article>
-
-      <article class="entry" id="v0.0.5">
-        <header><a class="version" href="#v0.0.5">0.0.5</a><time datetime="2026-12-22">December 22, 2026</time></header>
-        <div class="body">
-          <h3>Deathmatch never ends</h3>
-          <p>I dropped the first-to-20 limit. Your kills count for as long as you stay.</p>
-          <details>
-            <summary>All changes</summary>
-            <ul>
-              <li>Deathmatch has no kill limit.</li>
-              <li>Broken windows get repaired after a minute and a half, once nobody is near them.</li>
-              <li>The scoreboard keeps the right order past 99 kills.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="entry" id="v0.0.4">
-        <header><a class="version" href="#v0.0.4">0.0.4</a><time datetime="2026-12-22">December 22, 2026</time></header>
-        <div class="body">
-          <h3>The Maltings</h3>
-          <p>Deathmatch moved to its own map, a small walled hamlet with six buildings you can go inside.</p>
-          <details>
-            <summary>All changes</summary>
-            <h4>New</h4>
-            <ul>
-              <li>The Maltings has a kirk, a malt barn, a post office, a croft and two houses around a cobbled square.</li>
-              <li>Deathmatch plays like the main game: search for loot, open doors, bandage up, throw grenades, and take what the dead drop.</li>
-              <li>It can run on its own server, so nobody has to host.</li>
-            </ul>
-            <h4>Improved</h4>
-            <ul>
-              <li>Everyone starts with a rifle, a pistol, spare rounds, two bandages and a frag.</li>
-              <li>Shots are judged by where you saw your target, so good shots count even with some lag.</li>
-              <li>The Join form remembers your name and the last address.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="entry" id="v0.0.3">
-        <header><a class="version" href="#v0.0.3">0.0.3</a><time datetime="2026-12-22">December 22, 2026</time></header>
-        <div class="body">
-          <h3>Inside the houses</h3>
-          <p>The houses got real rooms, with the furniture people left behind.</p>
-          <details>
-            <summary>All changes</summary>
-            <h4>New</h4>
-            <ul>
-              <li>Crofts and two-storey houses have furnished rooms, with papered bedrooms, laid tables and coats on their pegs.</li>
-              <li>You can go inside the kirk, the post office and the malt barn.</li>
-              <li>Daylight comes in through the windows and fades across each room.</li>
-            </ul>
-            <h4>Improved</h4>
-            <ul>
-              <li>Survivors wear a weathered field jacket that moves with the wind, and hold every gun and grenade properly.</li>
-              <li>Clouds move over the loch, with beams of sun and mist on the water.</li>
-              <li>There are more spruce woods and thicker grass.</li>
-              <li>The service rifle kicks 35% less.</li>
-              <li>Shots, reloads and swaps respond right away when you join a friend’s game.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="entry" id="v0.0.2">
-        <header><a class="version" href="#v0.0.2">0.0.2</a><time datetime="2026-12-20">December 20, 2026</time></header>
-        <div class="body">
-          <h3>Weather and recoil</h3>
-          <p>Better mountains and mist, and guns that take a bit more work.</p>
-          <details>
-            <summary>All changes</summary>
-            <h4>Improved</h4>
-            <ul>
-              <li>Distant mountains keep their detail, and mist sits in the glens.</li>
-              <li>Trees and grass look less uniform.</li>
-              <li>The service rifle kicks sideways, and fast shots spread into a V.</li>
-              <li>Guns do less damage. The service rifle takes four body shots or two headshots without armor.</li>
-              <li>Tap to throw a grenade quickly, or hold to wind up.</li>
-            </ul>
-            <h4>Fixed</h4>
-            <ul>
-              <li>You can’t walk through loose rocks anymore.</li>
-              <li>Aiming no longer pushes your head into your collar.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="entry" id="v0.0.1">
-        <header><a class="version" href="#v0.0.1">0.0.1</a><time datetime="2026-12-18">December 18, 2026</time></header>
-        <div class="body">
-          <h3>The first version for friends</h3>
-          <p>The game got its name, a logo, and online deathmatch for up to eight players.</p>
-          <details>
-            <summary>All changes</summary>
-            <h4>New</h4>
-            <ul>
-              <li>Online deathmatch, with one friend hosting.</li>
-              <li>The name Stramash, plus a logo, an icon and a painted title screen.</li>
-              <li>Frag grenades, smoke grenades and Molotovs, with fire that spreads.</li>
-            </ul>
-            <h4>Improved</h4>
-            <ul>
-              <li>Rebuilt mountains, forests and lighting.</li>
-              <li>New gun models, with full reload animations for all four.</li>
-              <li>Faster swimming.</li>
-            </ul>
-          </details>
-        </div>
-      </article>
-
-      <article class="entry" id="before">
-        <header><a class="version" href="#before">Before</a><span class="when">From November 28, 2026</span></header>
-        <div class="body">
-          <h3>Three weeks without version numbers</h3>
-          <ul>
-            <li><b>November 28:</b> first playable build, with shooting, zombies, loot, the gas and bots.</li>
-            <li><b>December 6:</b> moved to the Godot engine.</li>
-            <li><b>December 7:</b> cars you can drive, recoil and a main menu.</li>
-            <li><b>December 11:</b> new guns, and moving makes your shots less accurate.</li>
-            <li><b>December 12:</b> Loch Arden, the map the game still uses.</li>
-            <li><b>December 15:</b> new buildings, menus and settings.</li>
-            <li><b>December 17:</b> smoother running, and a livelier fishing pier.</li>
+        <figure class="article-figure">
+          <img src="../assets/images/stramash/viaduct.webp" alt="A long stone railway viaduct beside a small town, with sunbeams over the mountains and smoke in the distance" width="1920" height="1080" loading="lazy">
+          <figcaption>Loch Arden</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <img src="../assets/images/stramash/funfair.webp" alt="The striped gateway of an empty funfair, with a helter-skelter and a big wheel behind it" width="1600" height="900" loading="lazy">
+          <figcaption>The funfair</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <img src="../assets/images/stramash/hatch.webp" alt="A glossy red hatchback on a lochside road" width="1600" height="900" loading="lazy">
+          <figcaption>The Rally Hatch</figcaption>
+        </figure>
+        <hr>
+        <section aria-labelledby="updates">
+          <h2 class="title-bar" id="updates">Update log</h2>
+          <ul class="updates" role="list">
+            <li><time datetime="2026-12-22">12/22/2026</time> <span><b>0.0.6</b> New town, funfair and cars <span class="new">NEW!</span></span></li>
+            <li><time datetime="2026-12-22">12/22/2026</time> <span><b>0.0.5</b> Endless deathmatch</span></li>
+            <li><time datetime="2026-12-22">12/22/2026</time> <span><b>0.0.4</b> New deathmatch map</span></li>
+            <li><time datetime="2026-12-22">12/22/2026</time> <span><b>0.0.3</b> House interiors</span></li>
+            <li><time datetime="2026-12-20">12/20/2026</time> <span><b>0.0.2</b> New recoil and scenery</span></li>
+            <li><time datetime="2026-12-18">12/18/2026</time> <span><b>0.0.1</b> First version for friends</span></li>
           </ul>
-        </div>
+        </section>
       </article>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <span>© 2026 Caleb Abraham. Last updated December 22, 2026.</span>
-    <a href="#top">Back to top</a>
-  </footer>
+    </main>
+    <aside class="side" aria-label="Extras">
+      <div class="side-box construction"><span>Under construction</span></div>
+      <p class="side-box visits" data-visits hidden>You have been here <output>000001</output> time(s)</p>
+      <p><a href="mailto:calebabraham21@gmail.com?subject=Guestbook">Sign my guestbook</a><br>(it’s just email)</p>
+      <ul class="badges" role="list">
+        <li><a class="badge badge-stramash" href="../projects/stramash.html">STRAMASH</a></li>
+        <li><span class="badge badge-size">Looks best at 800 x 600</span></li>
+        <li><span class="badge badge-frames">100% frame free</span></li>
+      </ul>
+    </aside>
+    <footer class="site-footer">
+      <span>© 2026 Caleb Abraham. Last updated December 22, 2026.</span>
+      <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
 </body>
 </html>
