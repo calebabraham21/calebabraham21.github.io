@@ -134,7 +134,7 @@ button { font: inherit; }
 .visits output { display: block; width: max-content; margin: .3rem auto; padding: .1rem .35rem; background: #000; color: #f33; font: 700 1.2rem/1.2 "Courier New", Courier, monospace; letter-spacing: .15em; box-shadow: var(--sunken); }
 .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .badge { display: grid; place-content: center; width: 88px; height: 31px; border: 2px outset #ccc; font: 700 9px/1.15 Verdana, Geneva, sans-serif; text-decoration: none; }
-.badge-stramash, .badge-stramash:is(:visited, :hover) { background: #23110f; color: #ff7a4d; }
+.badge-stramash, .badge-stramash:is(:visited, :hover) { background: #111214; color: #ff5a2b; }
 .badge-size { background: #000080; color: #fff; }
 .badge-frames { background: #fff; color: #c00; }
 
